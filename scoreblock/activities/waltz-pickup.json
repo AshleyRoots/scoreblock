@@ -1,0 +1,9 @@
+{
+  "id": "waltz-pickup",
+  "title": "Waltz with a pickup (3/4)",
+  "instructions": "Listen to the one-bar count-in (1, 2, 3). The pickup note follows straight after it, then bar 1 begins. Count three beats in every bar.",
+  "score": "scores/test-05-three-four.musicxml",
+  "tempo": 96,
+  "metronome": true,
+  "theme": "light"
+}

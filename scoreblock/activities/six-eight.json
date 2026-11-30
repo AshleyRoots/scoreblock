@@ -1,0 +1,9 @@
+{
+  "id": "six-eight",
+  "title": "Feeling 6/8",
+  "instructions": "6/8 has two beats per bar, each a dotted quarter note. The metronome clicks those two beats.",
+  "score": "scores/test-06-six-eight.musicxml",
+  "tempo": 60,
+  "metronome": true,
+  "theme": "light"
+}

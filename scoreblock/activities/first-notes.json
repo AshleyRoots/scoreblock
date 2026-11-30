@@ -1,0 +1,9 @@
+{
+  "id": "first-notes",
+  "title": "First Notes",
+  "instructions": "Listen once, then play along. Turn the metronome on to get a one-bar count-in.",
+  "score": "scores/first-notes.musicxml",
+  "tempo": 80,
+  "metronome": true,
+  "theme": "light"
+}
