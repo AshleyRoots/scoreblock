@@ -1096,3 +1096,46 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
+==============================================================================
+SOUND RECORDINGS
+==============================================================================
+
+Piano sound: Salamander Grand Piano V3
+Author: Alexander Holm
+Licence: Creative Commons Attribution 3.0 (CC BY 3.0)
+         https://creativecommons.org/licenses/by/3.0/
+Source: https://archive.org/details/SalamanderGrandPianoV3
+Files: public/scoreblock/sounds/piano/*.mp3
+
+Changes made for ScoreBlock: the velocity-8 recordings (one every three
+semitones, A0 to C8) were cut to 8 seconds with a 1.5-second fade-out, mixed
+to mono, re-encoded as 96 kb/s MP3 and renamed. These steps are in
+scripts/prepare-piano-samples.sh. ScoreBlock plays notes between the recorded
+ones by changing the playback speed of the nearest recording.
+
+------------------------------------------------------------------------------
+The MP3 conversion of these recordings came from
+@audio-samples/piano-mp3-velocity8 1.0.5 (https://github.com/darosh/samples-piano-mp3),
+whose packaging is under the MIT licence:
+------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2019 Jan Forst
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
